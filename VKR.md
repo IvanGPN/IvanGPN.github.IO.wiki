@@ -14,3 +14,4 @@
 * **А5** Создание средств визуализации процессов обработки информации <br>
 
 ### Блок А0:
+[https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/model.png]

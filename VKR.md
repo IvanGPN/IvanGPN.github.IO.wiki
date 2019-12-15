@@ -23,13 +23,19 @@
 ![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/model.png)
 
 ### Декомпозиция блока А0:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A0%20(1).png)
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A0.png)
 
 ### Декомпозиция блока А1:
 ![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A1.png)
 
 ### Декомпозиция блока А2:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A2%20(1).png)
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A2.png)
 
 ### Декомпозиция блока А3:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A3%20(1).png)
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A3.png)
+
+### Декомпозиция блока А4:
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A4.png)
+
+### Декомпозиция блока А4:
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A5.png)

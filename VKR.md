@@ -37,16 +37,16 @@
 ![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-A4.png)
 
 ### DFD-декомпозиция блока А31:
-![none]()
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-dfd-A31.png)
 
 ### DFD-декомпозиция блока А32:
-![none]()
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-dfd-A32.png)
 
 ### DFD-декомпозиция блока А33:
-![none]()
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-dfd-A33.png)
 
 ### DFD-декомпозиция блока А41:
-![none]()
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-dfd-A41.png)
 
 * Завершение идентификации потоков:
 ![none]()

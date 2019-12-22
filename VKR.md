@@ -19,10 +19,10 @@
 * **А4** Производство радиоэлеткронного прибора прибор<br>
 
 ### Блок А0:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/model-A0.png)
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/model.png)
 
 ### Декомпозиция блока А0:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-A0.png)
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A0.png)
 
 ### Декомпозиция блока А1:
 ![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-A1.png)
@@ -31,16 +31,16 @@
 ![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-A2.png)
 
 ### Декомпозиция блока А3:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-A3.png)
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomposition-A3.png)
 
 ### Декомпозиция блока А4:
 ![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-A4.png)
 
 ### DFD-декомпозиция блока А31:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-dfd-A31.png)
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/dfd-decomp-A31.png)
 
 ### DFD-декомпозиция блока А32:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-dfd-A32.png)
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/dfd-decomp-A32.png)
 
 ### DFD-декомпозиция блока А33:
 ![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/decomp-dfd-A33.png)

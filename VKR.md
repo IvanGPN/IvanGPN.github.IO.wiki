@@ -62,3 +62,16 @@
 ![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/PlantUML/modulePNG.png)
 
 [Код UML](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/PlantUML/moduleTXT.txt)
+
+# Определение числовых показателей для трудозатрат на разработку программных средств
+Сравнение процессов до автоматизации и после: 
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/Расчёты/Время%20поиска.png)
+
+Определение числа и сложности функциональных точек для модулей и хранилищ:
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/Расчёты/Функц%20точки.png)
+
+Расчет сложности разработки методом FPA/IFPUG:
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/Расчёты/Расчет%20сложности.png)
+
+Расчет трудозатрат на разработку «с нуля» методом COCOMO II:
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/Расчёты/Расчёт%20трудозатрат.png)  

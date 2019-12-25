@@ -71,7 +71,7 @@
 ![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/Расчёты/Функц%20точки.png)
 
 Расчет сложности разработки методом FPA/IFPUG:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/Расчёты/Расчет%20сложности.png)
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82%D1%8B/FPA%20IFPUG.png)
 
 Расчет трудозатрат на разработку «с нуля» методом COCOMO II:
-![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/Расчёты/Расчёт%20трудозатрат.png)  
+![none](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/Курсовая/Расчёты/COCOMO%20II.png)  
